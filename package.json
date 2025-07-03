@@ -1,8 +1,8 @@
 {
-  "name": "ssh2",
+  "name": "@imaness/ssh2",
   "version": "1.16.0",
-  "author": "Brian White <mscdex@mscdex.net>",
-  "description": "SSH2 client and server modules written in pure JavaScript for node.js",
+  "author": "Emmanuel Soriano <soriano.ej@gmail.com>",
+  "description": "Forked SSH2 client and server modules written in pure JavaScript for node.js",
   "main": "./lib/index.js",
   "engines": {
     "node": ">=10.16.0"
